@@ -1,22 +1,7 @@
-# Hi there!
+# Benjamin Ezekiel — CS 499 ePortfolio
 
-I'm **Ben**, a Computer Science student with an interest in software development, full-stack development, mobile applications, databases, and exploring new technologies.
+Static GitHub Pages website. Extract this package and commit its contents to the root of `TotallyNotBen.github.io` (not an enclosing folder). In Settings > Pages, select Deploy from a branch, main, /(root). Open index.html locally to preview.
 
-- 🎓 Currently studying **Computer Science**
-- 💻 Interested in **Software & Full-Stack Development**
-- 🌐 Building projects with **JavaScript, Node.js, Express, Angular, and MongoDB**
-- 📱 Developing mobile applications with **Java and Android Studio**
-- ☕ Working with **Java, Python, C++, and JavaScript**
-- 🗄️ Experience with **MongoDB, SQL, and SQLite**
-- 🧠 Exploring **Artificial Intelligence and Software Design**
-- 🔨 Always working on something new!
+The original video is split into consecutive parts without re-encoding for GitHub's file-size limit. Use Git rather than the browser uploader for files over 25 MB. Review the video for any credentials visible on screen before publishing; the original Grazioso notebook has been redacted, its outputs cleared, and its original Word documentation omitted as a precaution. Rotate any real credentials previously exposed.
 
-## 🛠️ Technologies & Tools
-
-`Java` `JavaScript` `Python` `C++` `HTML` `CSS` `Node.js` `Express` `Angular` `MongoDB` `SQLite` `Git` `GitHub`
-
-## 🚀 Projects
-
-Check out my repositories below to see some of the projects I've worked on.
-
-Thanks for stopping by! 👋
+Original and enhanced archives and milestone narratives are included. Application runtime testing and instructor feedback are not verified by this website packaging step.
