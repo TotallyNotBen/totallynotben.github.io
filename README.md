@@ -1,4 +1,4 @@
-# Benjamin Ezekiel — CS 499 ePortfolio
+# Benjamin Ezekiel - CS 499 ePortfolio
 
 Static GitHub Pages website. Extract this package and commit its contents to the root of `TotallyNotBen.github.io` (not an enclosing folder). In Settings > Pages, select Deploy from a branch, main, /(root). Open index.html locally to preview.
 
